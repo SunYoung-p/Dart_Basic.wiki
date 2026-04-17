@@ -1,1 +1,4 @@
-1. Variables(Dart_Variables)
+# Basic
+
+- [1. Variables](Variables)
+- [2. Data Types](Data-Types)
