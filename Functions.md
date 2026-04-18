@@ -65,3 +65,6 @@ String sayHello({
 
 그렇지 않으면 컴파일 에러가 발생하여 오류를 줄여준다.
 
+>[!Tip]
+>함수의 매개변수가 2개 이하는 Posional Parameters,  3개 이상부터는 Named Parameters 를 쓴다
+>로그인처럼 default value를 셋팅할 수 없는 함수 호출은 required를 써 주고, 아니면 defalut value 쓴다
